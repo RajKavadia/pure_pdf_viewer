@@ -1,0 +1,23 @@
+name: pure_pdf_viewer
+description: "A pure Flutter PDF viewer with no platform-side dependencies."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dart_pdf_reader: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.6.3
+  build_runner: ^2.11.1
+  build_test: ^3.5.7
+
+flutter:
+  uses-material-design: true
